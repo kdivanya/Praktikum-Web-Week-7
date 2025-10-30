@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haikyuu Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1 class="logo">HAIKYUU!!</h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-page="home">About</a></li>
+                    <li><a href="#contact" class="nav-link" data-page="home">Join Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="homePage" class="page active">
+        <section class="hero-section" id="home">
+            <div class="hero-content">
+                <div class="hero-image">
+                <div class="placeholder-image">
+                    <img src="poster haikyuu.jpeg" alt="Haikyuu Poster">
+                </div>
+                </div>
+                <div class="hero-info">
+                    <h2 class="anime-title">HAIKYUU!!</h2>
+                    <p class="anime-year">2014 | 4 Seasons | Sports • Drama • Comedy</p>
+                    <div class="rating">
+                        <span class="rating-score">9.5</span>
+                    </div>
+                    <p class="anime-description">
+                        Inspired by a championship match he sees on TV, junior high schooler
+                        Hinata joins a volleyball club and begins training, despite his short height.
+                    </p>
+                    <div class="genre-tags">
+                        <span class="tag">Sports</span>
+                        <span class="tag">Drama</span>
+                        <span class="tag">Comedy</span>
+                    </div>
+                    <button class="cta-button" id="watchBtn">Watch Now</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <h2 class="section-title">About the Series</h2>
+            <article class="about-content">
+                <p>
+                    Haikyuu!! is a beloved Japanese sports anime and manga series created by Haruichi Furudate, celebrated worldwide for its exhilarating matches, heartfelt storytelling, and inspiring characters. The series follows Shoyo Hinata, a passionate high school student who dreams of becoming a top volleyball player despite his short stature. After entering Karasuno High School, he joins the volleyball team and unexpectedly teams up with his former rival, Tobio Kageyama, a gifted but hot-headed setter. Together, they form an unstoppable duo that drives Karasuno toward regaining its reputation as a powerhouse team.
+
+                </p>
+                <p>
+                    Throughout its four seasons, Haikyuu!! delivers stunning animation, powerful teamwork dynamics, and deeply emotional moments that resonate beyond sports, showing the value of friendship, perseverance, and growth. Each character, from the fiery Hinata to the calm strategist Daichi and the unpredictable Nishinoya, adds depth to a story that’s both intense and uplifting.
+                </p>
+                <p>
+                    With its perfect mix of humor, tension, and inspiration, Haikyuu!! isn’t just an anime, it’s a story about chasing dreams, breaking limits, and finding strength in teamwork. Whether you’re a sports fan or not, Haikyuu!! will make your heart race, your hands sweat, and your soul cheer for every point scored.
+
+                </p>
+            </article>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <h2 class="section-title">Join Our Community</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">Submit</button>
+            </form>
+        </section>
+    </main>
+
+
+    <div id="imageModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDesc"></p>
+            <button class="modal-button" id="closeModalBtn">Close</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Haikyuu Fan Site. All rights reserved.</p>
+            <p class="footer-quote">"The ball hasn't dropped yet!"</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
